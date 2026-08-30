@@ -22,8 +22,8 @@
 }
 .skills{
     position: absolute;
-    left:10;
     width: 3px;
+    transform: translateX(20px);
     height: 0vh;
     background-color:var(--secondhighlighter);
     border-radius: 50px;
