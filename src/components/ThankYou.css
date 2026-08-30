@@ -1,0 +1,92 @@
+:root {
+  --main-background: #3a4a3a;
+  --highlighter: #e8b830;
+   --secondhighlighter: #c97a4a;
+  --headingwhite: #f4efe6;
+  --semiwhite:#F4EFE6;
+   --font-heading: 'Playfair Display', serif;
+  --font-body: 'Neue Montreal', 'General Sans', 'Inter', sans-serif;
+}
+.thankyou{
+    margin-top: 80px;
+    height: 150px;
+    display: grid;
+    place-items: center;
+
+ }
+.thankyou a{
+    text-decoration: none;
+}
+.see{
+    padding: 10px;
+    font-weight: 560;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family:"Neue Montreal", "General Sans", "Inter", sans-serif;
+    border: none;
+    width: 200px;
+    background-color: var(--highlighter);
+    outline: 0.01px solid black;
+    border-radius: 10px;
+    box-shadow: 1px 12px 8px #3a4a3a;
+    animation: bouncing 2s infinite ease forwards 
+
+}
+.visits p{
+    color: var(--main-background);
+    /* outline: 1px var(--main-background); */
+    
+}
+.pointer{
+    height: 20px;
+    translate: 10px;
+}
+.see span{
+    translate: -20px;
+}
+@keyframes bouncing{
+    0%{
+        transform: translateY(0),
+        
+    }
+    50%{
+         transform: translateY(-10px);
+
+    }
+    100%{
+         transform: translateY(0),
+    }
+
+}
+.visits{
+    margin-top: 20px;
+    display: grid;
+    place-items: center;
+    gap:10px;
+}
+.icons{
+    display: flex;
+    width: 300px;
+    justify-content: center;
+    gap:30px;
+    transform: translateY(-10px);
+}
+.icons img{
+    height: 50px;
+    transition: transform 0.3s ease-in;
+}
+.icons img:hover{
+    transform: translateY(-6px);
+}
+@media (min-width:1024px){
+    .thankyou{
+        display: flex;
+        justify-content: space-around;
+    }
+    .visits{
+        margin-top: -30px;
+    }
+    
+
+}

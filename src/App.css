@@ -1,0 +1,22 @@
+:root {
+  --main-background: #3a4a3a;
+  --highlighter: #e8b830;
+  --headingwhite: #f4efe6;
+  --semiwhite:#F4EFE6;
+   --font-heading: 'Playfair Display', serif;
+  --font-body: 'Neue Montreal', 'General Sans', 'Inter', sans-serif;
+}
+
+html,
+body {
+  background-color:#F2ECE1;
+  font-family:var(--font-body);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  min-width: 400px;
+}
+::-webkit-scrollbar{
+  scrollbar-width: none;
+}
